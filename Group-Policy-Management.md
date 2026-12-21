@@ -102,11 +102,11 @@ The policy will apply to users within the IT OU, provided they have permission t
 
 **Desktop Wallpaper Configuration**
 
-[Insert screenshot here]
+<img width="1026" height="768" alt="image" src="https://github.com/user-attachments/assets/2de00c83-2817-46a9-ad39-8d7bbcfecd3c" />
 
 **Applied Desktop Wallpaper on Client**
 
-[Insert screenshot here]
+<img width="1023" height="771" alt="Screenshot 2026-12-20 154959" src="https://github.com/user-attachments/assets/6c8718c0-43f1-4af8-9d0d-25e74067c728" />
 
 ---
 
@@ -168,11 +168,7 @@ Windows should reject a password that does not satisfy the domain password polic
 
 **Password Policy Configuration**
 
-[Insert screenshot here]
-
-**Domain Password Requirements**
-
-[Insert screenshot here]
+<img width="1026" height="767" alt="Screenshot 2026-12-20 155442" src="https://github.com/user-attachments/assets/7b6026a3-c863-4af2-ac9f-276917a7c6a9" />
 
 ---
 
@@ -242,11 +238,12 @@ Windows should reject a password that does not satisfy the domain password polic
 
 **Block Control Panel GPO Configuration**
 
-[Insert screenshot here]
+<img width="1026" height="765" alt="Screenshot 2026-12-20 155750" src="https://github.com/user-attachments/assets/b10cd78f-eb30-452c-ae41-fa95a8fe8d17" />
+
 
 **Control Panel Restriction on Client**
 
-[Insert screenshot here]
+<img width="1023" height="768" alt="Screenshot 2026-12-20 155845" src="https://github.com/user-attachments/assets/71733f25-d648-45c1-84c9-e14f91aaa2ef" />
 
 ---
 
