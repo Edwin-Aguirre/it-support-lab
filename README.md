@@ -8,12 +8,15 @@ Welcome to my IT Support Home Lab documentation. This repository contains hands-
 |---|---|
 | [Reset a Domain User Password](Reset-Password.md) | Step-by-step instructions for resetting a domain user's password using Active Directory Users and Computers. |
 | [Group Policy Management](Group-Policy-Management.md) | Configure desktop wallpaper, password complexity, and Control Panel restrictions using Group Policy. |
+| [File Share Permissions](File-Share-Permissions.md) | Create network shared folders and configure share and NTFS permissions using Active Directory security groups. |
 
 ## Skills Demonstrated
 
 - Windows Server administration
 - Active Directory and user management
+- Active Directory security groups
+- File sharing and folder permissions
+- NTFS and share permission configuration
 - Group Policy configuration
 - Windows 11 troubleshooting
 - Technical documentation
-
