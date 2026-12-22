@@ -37,9 +37,9 @@ Before configuring folder permissions, create security groups to manage access.
 4. Click **Check Names**, then **OK**.
 5. Repeat these steps for `HR_Folder_Access`, adding an HR department user.
 
-**Screenshot 1 – Active Directory Security Groups**
+**Active Directory Security Groups**
 
-*Insert a screenshot showing both security groups and their respective members in Active Directory Users and Computers.*
+<img width="1026" height="769" alt="Screenshot 2026-12-21 160702" src="https://github.com/user-attachments/assets/66f950b3-1881-47e6-ba6d-711642c4e4ed" />
 
 ## 2. Create the Shared Folder
 
@@ -58,9 +58,9 @@ C:\
         └── Sales-Confidential.txt
 ```
 
-**Screenshot 2 – Shared Folder Structure**
+**Shared Folder Structure**
 
-*Insert a screenshot of File Explorer showing the CompanyShares folder, Sales subfolder, and test document.*
+<img width="1026" height="769" alt="Screenshot 2026-12-21 160823" src="https://github.com/user-attachments/assets/d91f3eae-d181-41f0-83d8-038d9ed4c2f2" />
 
 ## 3. Configure Share Permissions
 
@@ -83,9 +83,9 @@ Share permissions control access when users connect to a folder over the network
 
 Only members of the Sales security group should receive access through these share permissions.
 
-**Screenshot 3 – Advanced Sharing Permissions**
+**Advanced Sharing Permissions**
 
-*Insert a screenshot showing the Sales_Folder_Access group and its allowed Read and Change permissions.*
+<img width="1026" height="768" alt="Screenshot 2026-12-21 160949" src="https://github.com/user-attachments/assets/777bb127-dcbd-4f77-8a9d-433df7016f99" />
 
 ## 4. Configure NTFS Permissions
 
@@ -108,9 +108,9 @@ Keep the existing SYSTEM and Administrators entries, as these are important for 
 
 Do not add an explicit Deny entry for the HR group. The HR group simply does not receive permission to access the folder.
 
-**Screenshot 4 – NTFS Security Permissions**
+**NTFS Security Permissions**
 
-*Insert a screenshot of the Security tab showing Sales_Folder_Access and its assigned permissions.*
+<img width="1026" height="768" alt="Screenshot 2026-12-21 161127" src="https://github.com/user-attachments/assets/7fd45718-32e5-49d0-b929-f72039c1f545" />
 
 ## 5. Access the Shared Folder from Windows 11
 
@@ -145,9 +145,9 @@ The server's expected labnet IP address is `192.168.50.10`.
 
 **Expected Result:** The Sales user can open the shared folder, read the existing document, and create new files.
 
-**Screenshot 5 – Successful Sales User Access**
+**Successful Sales User Access**
 
-*Insert a screenshot showing the Sales shared folder open in Windows 11, with Sales-Confidential.txt visible.*
+<img width="1023" height="763" alt="Screenshot 2026-12-21 161558" src="https://github.com/user-attachments/assets/3acca3ca-c5f2-49dd-9c82-54b24665930a" />
 
 ### Test Using the HR Account
 
@@ -172,9 +172,9 @@ Then reconnect using the HR account.
 
 **Expected Result:** The HR user receives an Access Denied message because the account does not have permission to access the shared folder.
 
-**Screenshot 6 – Access Denied for HR User**
+**Access Denied for HR User**
 
-*Insert a screenshot showing the access-denied message when the HR account attempts to open the Sales shared folder.*
+<img width="1023" height="770" alt="Screenshot 2026-12-21 161352" src="https://github.com/user-attachments/assets/befcf3ce-b440-4d3c-beba-44c527c1d0d5" />
 
 ## 6. Share Permissions vs. NTFS Permissions
 
