@@ -1,0 +1,6 @@
+GivenName,Surname,SamAccountName,UserPrincipalName,OU
+Alex,Johnson,alex.johnson,alex.johnson@lab.local,"OU=IT,DC=lab,DC=local"
+Sarah,Smith,sarah.smith,sarah.smith@lab.local,"OU=IT,DC=lab,DC=local"
+Michael,Brown,michael.brown,michael.brown@lab.local,"OU=Sales,DC=lab,DC=local"
+Emily,Davis,emily.davis,emily.davis@lab.local,"OU=Sales,DC=lab,DC=local"
+Daniel,Wilson,daniel.wilson,daniel.wilson@lab.local,"OU=HR,DC=lab,DC=local"
