@@ -76,3 +76,20 @@ Consider adding screenshots showing:
 1. The five rows in `users.csv`.
 2. The PowerShell output showing accounts created or skipped.
 3. The verification output showing the five accounts and their OUs.
+
+## Screenshots
+
+### 1. CSV User Data
+
+<img width="1026" height="768" alt="Screenshot 2026-12-23 175008" src="https://github.com/user-attachments/assets/9bfc3ba6-f229-452e-97d6-1aae845c5a6c" />
+
+### 2. PowerShell Script Execution
+
+<img width="1026" height="215" alt="Screenshot 2026-12-23 175041" src="https://github.com/user-attachments/assets/f834abcb-fefa-4a45-afa1-3bdf265a86cc" />
+
+
+### 3. Active Directory User Verification
+
+<img width="1026" height="768" alt="Screenshot 2026-12-23 175148" src="https://github.com/user-attachments/assets/45cca175-4fb1-45e6-a07f-05314f371419" />
+
+   
