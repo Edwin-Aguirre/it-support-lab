@@ -40,11 +40,7 @@ ping 192.168.50.10
 
 **Expected Result:** The server responds to the ping requests.
 
-**Screenshot 1: Network Connectivity**
-
-_Insert a screenshot showing the Windows 11 client's `ipconfig` output and successful ping to DC01._
-
-![Screenshot 1 - Network Connectivity](screenshots/printer-network-connectivity.png)
+<img width="1280" height="612" alt="Screenshot 2026-12-26 165138" src="https://github.com/user-attachments/assets/457562e0-d8c5-418b-9f76-204a4611da62" />
 
 ## Part 2: Install a Printer on Windows Server
 
@@ -70,11 +66,7 @@ LabPrinter
 
 **Note:** Microsoft Print to PDF is a virtual printer and may not support normal network sharing. If it does not work with this exercise, use a compatible printer driver instead.
 
-**Screenshot 2: Printer Installation**
-
-_Insert a screenshot of Print Management showing LabPrinter listed under DC01 → Printers._
-
-![Screenshot 2 - Installed Printer](screenshots/printer-installed.png)
+<img width="1280" height="610" alt="Screenshot 2026-12-26 165212" src="https://github.com/user-attachments/assets/2e659d46-efc5-4265-b38c-fa44762e952e" />
 
 ## Part 3: Enable Printer Sharing
 
@@ -98,11 +90,7 @@ The printer can now be accessed through the following network path:
 
 This is a UNC (Universal Naming Convention) path used to access shared network resources.
 
-**Screenshot 3: Printer Sharing Configuration**
-
-_Insert a screenshot of the printer's Sharing tab showing Share this printer enabled and the share name LabPrinter._
-
-![Screenshot 3 - Printer Sharing](screenshots/printer-sharing.png)
+<img width="1280" height="610" alt="Screenshot 2026-12-26 165257" src="https://github.com/user-attachments/assets/46517ab9-2523-4e36-959c-4796c0019bf5" />
 
 ## Part 4: Connect the Windows 11 Client
 
@@ -134,11 +122,7 @@ Alternatively, the shared printer can be added manually:
 
 6. Follow the prompts to finish installation.
 
-**Screenshot 4: Connecting to the Shared Printer**
-
-_Insert a screenshot of File Explorer showing the shared LabPrinter on DC01, or the Windows printer connection process._
-
-![Screenshot 4 - Shared Printer](screenshots/printer-client-connection.png)
+<img width="1280" height="610" alt="Screenshot 2026-12-26 165353" src="https://github.com/user-attachments/assets/da9a1f8d-7d80-4fbd-bd5f-5338d024abb8" />
 
 ## Part 5: Verify the Printer Connection
 
@@ -150,17 +134,7 @@ _Insert a screenshot of File Explorer showing the shared LabPrinter on DC01, or 
 
 **Expected Result:** The Windows 11 client successfully connects to the shared printer hosted on DC01.
 
-**Screenshot 5: Client Printer Configuration**
-
-_Insert a screenshot showing LabPrinter installed under Windows 11 Printers & scanners._
-
-![Screenshot 5 - Client Printer](screenshots/printer-client-installed.png)
-
-**Optional Screenshot 6: Successful Test Print**
-
-_Insert a screenshot showing a successful test page or completed print job, if supported._
-
-![Screenshot 6 - Test Print](screenshots/printer-test-page.png)
+<img width="1280" height="609" alt="Screenshot 2026-12-26 165435" src="https://github.com/user-attachments/assets/668ba9fa-2a9b-4a66-8ac6-ab96650edb8e" />
 
 ## Part 6: Printer Troubleshooting
 
