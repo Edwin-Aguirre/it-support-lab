@@ -11,6 +11,12 @@ Welcome to my IT Support Home Lab documentation. This repository contains hands-
 | [File Share Permissions](File-Share-Permissions.md) | Create network shared folders and configure share and NTFS permissions using Active Directory security groups. |
 | [PowerShell Cheat Sheet](PowerShell-Cheat-Sheet.md) | Basic PowerShell and Windows networking commands for IT troubleshooting. |
 
+## PowerShell Projects
+
+| Project | Description |
+|---|---|
+| [Bulk Active Directory User Creation](PowerShell/README.md) | Automate the creation of multiple Active Directory user accounts using PowerShell, CSV files, and `New-ADUser`. |
+
 ## Skills Demonstrated
 
 - Windows Server administration
@@ -19,5 +25,6 @@ Welcome to my IT Support Home Lab documentation. This repository contains hands-
 - File sharing and folder permissions
 - NTFS and share permission configuration
 - Group Policy configuration
+- PowerShell scripting and automation
 - Windows 11 troubleshooting
 - Technical documentation
