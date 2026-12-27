@@ -10,6 +10,7 @@ Welcome to my IT Support Home Lab documentation. This repository contains hands-
 | [Group Policy Management](Group-Policy-Management.md) | Configure desktop wallpaper, password complexity, and Control Panel restrictions using Group Policy. |
 | [File Share Permissions](File-Share-Permissions.md) | Create network shared folders and configure share and NTFS permissions using Active Directory security groups. |
 | [PowerShell Cheat Sheet](PowerShell-Cheat-Sheet.md) | Basic PowerShell and Windows networking commands for IT troubleshooting. |
+| [Printer Setup](Printer-Setup.md) | Instructions for configuring and connecting a shared network printer using Windows Server 2025. |
 
 ## PowerShell Projects
 
