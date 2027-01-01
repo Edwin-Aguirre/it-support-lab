@@ -29,7 +29,7 @@ Defender Antivirus.
 -   **Scan result:** No current threats
 -   **Threats detected:** None
 
-**Screenshot 1 --- Windows Defender scan result**
+<img width="1280" height="1305" alt="Screenshot 2026-12-29 153214" src="https://github.com/user-attachments/assets/97de3d8c-8ef5-4835-af36-386432b6c19e" />
 
 ------------------------------------------------------------------------
 
@@ -70,7 +70,7 @@ The rule can also be checked in PowerShell:
 Get-NetFirewallRule -DisplayName "Lab - Allow TCP Port 8080"
 ```
 
-**Screenshot 2 --- Inbound firewall rule**
+<img width="1280" height="1309" alt="Screenshot 2026-12-29 153634" src="https://github.com/user-attachments/assets/9a239cbc-8202-4b3f-a72f-860869b75083" />
 
 ------------------------------------------------------------------------
 
@@ -92,9 +92,6 @@ information recorded about a failed logon.
 
 ### Event information reviewed
 
-  -----------------------------------------------------------------------
-  Field                               What it can tell the technician
-  ----------------------------------- -----------------------------------
   Account Name                        The account name associated with
                                       the failed attempt
 
@@ -130,7 +127,7 @@ further investigation.
 -   **Source workstation / IP:** CLIENT01
 -   **Notes:** This event is generated when a logon request fails. It is generated on the computer where access was attempted.
 
-**Screenshot 3 --- Event Viewer failed logon event**
+<img width="1280" height="1309" alt="Screenshot 2026-12-29 160100" src="https://github.com/user-attachments/assets/a831512b-fccb-4292-9d9f-4facce7611fa" />
 
 ------------------------------------------------------------------------
 

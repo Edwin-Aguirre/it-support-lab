@@ -11,6 +11,7 @@ Welcome to my IT Support Home Lab documentation. This repository contains hands-
 | [File Share Permissions](File-Share-Permissions.md) | Create network shared folders and configure share and NTFS permissions using Active Directory security groups. |
 | [PowerShell Cheat Sheet](PowerShell-Cheat-Sheet.md) | Basic PowerShell and Windows networking commands for IT troubleshooting. |
 | [Printer Setup](Printer-Setup.md) | Instructions for configuring and connecting a shared network printer using Windows Server 2025. |
+| [Security Basics](Security-Basics.md) | Windows Defender malware scans, Windows Firewall rules, and investigating failed login attempts using Event Viewer. |
 
 ## PowerShell Projects
 
@@ -29,3 +30,7 @@ Welcome to my IT Support Home Lab documentation. This repository contains hands-
 - PowerShell scripting and automation
 - Windows 11 troubleshooting
 - Technical documentation
+- Windows Defender and malware scanning
+- Windows Defender Firewall configuration
+- Windows Security event log analysis
+- Failed login investigation (Event ID 4625)
